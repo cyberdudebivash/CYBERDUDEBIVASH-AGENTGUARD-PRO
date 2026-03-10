@@ -1,0 +1,43 @@
+CYBERDUDEBIVASH AGENTGUARD PRO  
+Proprietary Commercial License  
+Copyright © 2026 Bivash Kumar (CyberdudeBivash). All rights reserved.
+
+This software and associated documentation files (the "Software") are the proprietary 
+and confidential property of Bivash Kumar ("Licensor").
+
+Permission is hereby granted, only to entities or individuals who have purchased 
+a valid commercial license directly from the Licensor, to use, execute, and 
+integrate the Software solely for internal business purposes, subject to the 
+following strict conditions:
+
+1. The Software may only be used under an active, paid subscription or perpetual 
+   license agreement issued by the Licensor.
+
+2. No right to copy, reproduce, distribute, sublicense, sell, lease, lend, 
+   modify, create derivative works of, decompile, reverse engineer, disassemble, 
+   or otherwise attempt to derive source code from the Software is granted.
+
+3. The Software must not be used to develop competing products or services.
+
+4. All copies must retain this copyright notice, the above license terms, 
+   and all disclaimers.
+
+5. Usage is metered and reported per the agreed pricing model (per-agent, 
+   API calls, etc.). Tampering with metering is considered material breach.
+
+DISCLAIMER: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, 
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF 
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. 
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER 
+LIABILITY ARISING FROM USE OF THE SOFTWARE.
+
+Violation of any term terminates all rights immediately and may result in 
+legal action.
+
+For licensing inquiries, custom deployments, or enterprise agreements:  
+bivash@cyberdudebivash.com
+
+Signed:  
+Bivash Kumar (CyberdudeBivash)  
+Bengaluru, India  
+March 2026

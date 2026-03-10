@@ -1,0 +1,12 @@
+2026-03-10 14:23:15 [INFO] agentguard.core: Starting CYBERDUDEBIVASH AGENTGUARD PRO core engine
+2026-03-10 14:23:15 [INFO] agentguard.core: PostgreSQL connection established
+2026-03-10 14:23:15 [INFO] agentguard.core: Blockchain auditor initialized
+2026-03-10 14:23:15 [WARNING] agentguard.core: Kubernetes client not available: Invalid kube-config file. No configuration found.
+2026-03-10 14:23:15 [INFO] agentguard.core: Event processing background task started
+2026-03-10 14:23:16 [ERROR] agentguard.core: Kafka error: KafkaError{code=UNKNOWN_TOPIC_OR_PART,val=3,str="Subscribed topic not available: agent-events: Broker: Unknown topic or partition"}
+2026-03-10 14:24:12 [INFO] agentguard.core: Starting CYBERDUDEBIVASH AGENTGUARD PRO core engine
+2026-03-10 14:24:12 [INFO] agentguard.core: PostgreSQL connection established
+2026-03-10 14:24:12 [INFO] agentguard.core: Blockchain auditor initialized
+2026-03-10 14:24:12 [WARNING] agentguard.core: Kubernetes client not available: Invalid kube-config file. No configuration found.
+2026-03-10 14:24:12 [INFO] agentguard.core: Event processing background task started
+2026-03-10 14:24:12 [ERROR] agentguard.core: Kafka error: KafkaError{code=UNKNOWN_TOPIC_OR_PART,val=3,str="Subscribed topic not available: agent-events: Broker: Unknown topic or partition"}
